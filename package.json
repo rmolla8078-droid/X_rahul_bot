@@ -1,0 +1,19 @@
+
+{
+  "name": "x-rahul-bot",
+  "version": "1.0.0",
+  "description": "X RAHUL BOT - WhatsApp Group Management Bot",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "@hapi/boom": "^10.0.1",
+    "pino": "^9.6.0"
+  }
+}
